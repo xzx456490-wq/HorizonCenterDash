@@ -1,0 +1,27 @@
+﻿# Build output
+bin/
+obj/
+artifacts/
+.vs/
+TestResults/
+*.user
+
+# Local tool/config state
+.claude/
+.codex/
+.agents/
+.mcp.json
+
+# Local screenshots / reference captures
+微信图片_*
+*.tmp
+
+# secrets
+.env
+!mcp-mimo-server/.env.example
+
+# python
+venv/
+__pycache__/
+*.egg-info/
+*.pyc

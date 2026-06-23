@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat Code Coverage">
+        <Configuration>
+          <Format>cobertura</Format>
+          <ExcludeByFile>**/App.xaml.cs,**/MainWindow.xaml.cs,**/TachometerControl.cs,**/RightControlHotKey.cs,**/ScreenRedZoneCalibrationService.cs,**/*.g.cs,**/*.g.i.cs</ExcludeByFile>
+          <Exclude>[HorizonCenterDash]HorizonCenterDash.App,[HorizonCenterDash]HorizonCenterDash.MainWindow,[HorizonCenterDash]HorizonCenterDash.Presentation.TachometerControl,[HorizonCenterDash]HorizonCenterDash.Presentation.SystemClock,[HorizonCenterDash]XamlGeneratedNamespace.*</Exclude>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>
